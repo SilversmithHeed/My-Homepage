@@ -3,7 +3,7 @@ title: "Optimizing Large Language Models for Contextual Reasoning in Multi-Task 
 collection: publications
 category: conferences
 permalink: /publication/2025-07-01-optimizing-llms-contextual-reasoning
-excerpt: 'This paper proposes optimization strategies for LLMs to enhance contextual reasoning across multiple tasks, with empirical results showing superior adaptability in dynamic environments.'
+excerpt: 'This paper proposes optimization strategies for LLMs to enhance contextual reasoning across multiple tasks, with empirical results showing superior adaptability in dynamic environments.<br><strong>Code status:</strong> Coming soon — the repository is marked “🚧 To be released.”'
 date: 2025-07-01
 venue: 'Accepted at COAI 2025 - Conference on Artificial Intelligence'
 slidesurl: 'http://yourwebsite.com/files/slides-optimizing-llms.pdf'
